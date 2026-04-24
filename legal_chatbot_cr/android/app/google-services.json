@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1067411514390",
+    "project_id": "legalchatbot-9b1d0",
+    "storage_bucket": "legalchatbot-9b1d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067411514390:android:d76e56e095767b910e8137",
+        "android_client_info": {
+          "package_name": "com.example.legal_chatbot_cr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDam5mdpukYle-_Mdg6bfVPlr-yOuoytzY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
